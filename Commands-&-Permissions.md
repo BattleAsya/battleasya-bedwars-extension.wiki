@@ -1,3 +1,4 @@
+### General
 * `/bwureload` - bwutility.reload - Reload config. <br>
 
 <hr>
