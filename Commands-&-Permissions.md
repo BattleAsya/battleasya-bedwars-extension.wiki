@@ -1,4 +1,4 @@
-### General
+### Core
 []: Optional; <>: Compulsory <br>
 * `/bwureload` - bwutility.reload - Reload config. <br>
 
