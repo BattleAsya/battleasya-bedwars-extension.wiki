@@ -6,10 +6,6 @@
     <a href="https://github.com/denniemok/BA-BedWars-Extension/releases">Latest Release</a> •
     <a href="https://github.com/denniemok/BA-BedWars-Extension/wiki">User Guide</a> •
     <a href="https://github.com/denniemok/BA-BedWars-Extension/issues">Issue Tracker</a>
-</p>
-
-<p align="center">
-    <img src="https://img.shields.io/badge/Version-1.0.2-green"> <img src="https://img.shields.io/badge/Spigot-1.8+-lightgrey"> <img src="https://img.shields.io/badge/License-MIT-blue"> <img src="https://img.shields.io/badge/Language-Java-yellow">
 </p><br>
 
 <hr>
