@@ -14,9 +14,10 @@
 
 <hr>
 
-### Introduction
-This simple extension introduces several EULA-friendly enhancement to the 2 installed plugins (i.e., BedWars Minigame, AlonosoLevels) on BattleAsya. Since the extension was initially made for exclusive use on BattleAsya, most of the messages and parameters were hard-coded (i.e., non-configurable).<p>
+This simple extension introduces several EULA-friendly enhancements to the 2 installed plugins (i.e., BedWars Minigame, AlonosoLevels) on BattleAsya. Since the extension was initially made for exclusive use on BattleAsya, most of the messages and parameters were hard-coded (i.e., non-configurable).<p>
 
-BattleAsya had been using this extension on all its BedWars instances ever since 2021. Until today, the functions it offers still makes up a large part of BattleAsya's VIP benefits. <p>
+BattleAsya had been using this extension on all its BedWars instances ever since 2021. Until today, the functions it offers still make up a large part of BattleAsya's VIP benefits. <p>
 
 <hr>
+
+This project is released under the [MIT License](https://opensource.org/license/mit/).
