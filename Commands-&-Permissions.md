@@ -1,4 +1,4 @@
-### General
+### General Purposes
 []: Optional; <>: Compulsory <br>
 * `/bwureload` - (bwutility.reload) - Reload config. <br>
 
