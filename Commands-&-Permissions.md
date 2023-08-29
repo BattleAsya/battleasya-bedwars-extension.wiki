@@ -16,7 +16,7 @@
 
 <hr>
 
-### AlonsoLevels Booster
+### AlonsoLevels Boosters
 []: Optional; <>: Compulsory <br>
 * `/booster` - (no permission) - Display help menu. <br>
 * `/booster status` - (no permission) - Display booster status. <br>
