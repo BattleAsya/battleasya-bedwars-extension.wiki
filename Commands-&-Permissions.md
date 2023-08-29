@@ -1,4 +1,5 @@
 ### General
+[]: Optional; <>: Compulsory <br>
 * `/bwureload` - bwutility.reload - Reload config. <br>
 
 <hr>
@@ -24,4 +25,4 @@
 
 <hr>
 
-
+This project is released under the [MIT License](https://opensource.org/license/mit/).
